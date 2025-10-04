@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "InvestigadoresAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\InvestigadoresWeb\\InvestigadoresWeb.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
